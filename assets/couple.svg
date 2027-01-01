@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edcbd2"/>
+      <stop offset="1" stop-color="#b96f80"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff8f1"/>
+      <stop offset="1" stop-color="#dabbbf"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="url(#bg)"/>
+  <circle cx="400" cy="330" r="270" fill="#f7dde1" opacity=".38"/>
+  <path d="M0 760C180 690 285 720 420 660c150-66 254-18 380 40v200H0z" fill="#763246" opacity=".38"/>
+  <ellipse cx="322" cy="355" rx="82" ry="98" fill="#d9a18d"/>
+  <ellipse cx="505" cy="350" rx="82" ry="98" fill="#c8917d"/>
+  <path d="M246 350c18-112 158-156 202-34-30-32-86-38-132-14-32 16-57 41-70 48z" fill="#4b2730"/>
+  <path d="M430 348c10-112 145-135 181-25-28-46-79-66-128-47-27 11-43 38-53 72z" fill="#352129"/>
+  <path d="M158 900c12-275 86-424 158-424 74 0 132 136 144 424z" fill="#4f1d2e"/>
+  <path d="M398 900c2-272 76-430 150-430 91 0 160 140 174 430z" fill="url(#dress)"/>
+  <path d="M250 596c58-5 133 52 190 114-91 22-189 18-269-21z" fill="#78364a" opacity=".9"/>
+  <path d="M523 569c-65 17-112 73-154 143 96 24 194-2 254-58z" fill="#ead1d1" opacity=".92"/>
+  <g fill="#f2cfcd" opacity=".8">
+    <circle cx="160" cy="210" r="18"/>
+    <circle cx="690" cy="180" r="13"/>
+    <circle cx="110" cy="430" r="10"/>
+    <circle cx="650" cy="520" r="16"/>
+  </g>
+</svg>
